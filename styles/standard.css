@@ -1,0 +1,25 @@
+*{
+    position: relative;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    font-size: inherit;
+    margin: 0;
+    padding: 0;
+    border: inherit;
+    color: inherit;
+    background-color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    
+}
+
+ul, ol {
+    list-style-type: none;
+}
+
