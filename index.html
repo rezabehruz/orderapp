@@ -18,9 +18,11 @@
       href="https://fonts.googleapis.com/css2?family=Palanquin+Dark:wght@400;500;600;700&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script src="script.js"></script>
+    <script src="scripts/db.js"></script>
+    <script src="scripts/template.js"></script>
+    <script src="script.js" defer></script>
   </head>
-  <body>
+  <body onload="renderFoods()">
     <header>
       <div class="content">
         <nav>
@@ -58,28 +60,25 @@
         </div>
         <div class="food-content">
           <article id="article-food-content" class="article-food-content">
-            <article id="article-group-food1" class="article-group-food">
+            <article
+              id="article-group-food-1"
+              class="article-group-food-1 d-none"
+            >
               <div class="article-head">
                 <span></span>
                 <h2 class="palanquin-semibold">Pizza (30cm)</h2>
                 <img src="assets/img/pizza/pizza-logo.png" alt="pizza-logo" />
               </div>
-              <article id="article-food" class="article-food">
-                <img src="assets/img/pizza/margherita.jpg" alt="margherita" />
-                <div class="details-options-food palanquin-medium">
-                  <div class="title-price-food palanquin-semibold">
-                    <h2>Pizza Margherita</h2>
-                    <p>11,90€</p>
-                  </div>
-                  <p>Tomato Sauce, Mozarila</p>
-                  <div class="options-food">
-                    <button class="add-to-basket border-radius-20">
-                      Add to basket
-                    </button>
-                    <button>+</button>
-                  </div>
-                </div>
-              </article>
+            </article>
+            <article
+              id="article-group-food-2"
+              class="article-group-food-2 d-none"
+            >
+              <div class="article-head">
+                <span></span>
+                <h2 class="palanquin-semibold">Burger</h2>
+                <img src="assets/img/burger/burger.png" alt="pizza-logo" />
+              </div>
             </article>
           </article>
           <article
@@ -87,84 +86,19 @@
             class="article-basket-content palanquin-medium"
           >
             <h2>Your Basket</h2>
-            <div class="basket-food-content">
-              <section id="section-food" class="section-food">
-                <h3>1 x Pizza Margherita</h3>
-                <div class="price-options-content">
-                  <div class="options-content">
-                    <button class="m-top-5">
-                      <img src="assets/icons/delete.png" alt="delete" />
-                    </button>
-                    <span class="m-bottom-2 palanquin-semibold">1</span>
-                    <button class="m-top-2">+</button>
-                  </div>
-                  <span>11,90€</span>
-                </div>
-              </section>
-              <section id="section-food" class="section-food">
-                <h3>1 x Pizza Margherita</h3>
-                <div class="price-options-content">
-                  <div class="options-content">
-                    <button class="m-top-5">
-                      <img src="assets/icons/delete.png" alt="delete" />
-                    </button>
-                    <span class="m-bottom-2 palanquin-semibold">1</span>
-                    <button class="m-top-2">+</button>
-                  </div>
-                  <span>11,90€</span>
-                </div>
-              </section>
-              <section id="section-food" class="section-food">
-                <h3>1 x Pizza Margherita</h3>
-                <div class="price-options-content">
-                  <div class="options-content">
-                    <button class="m-top-5">
-                      <img src="assets/icons/delete.png" alt="delete" />
-                    </button>
-                    <span class="m-bottom-2 palanquin-semibold">1</span>
-                    <button class="m-top-2">+</button>
-                  </div>
-                  <span>11,90€</span>
-                </div>
-              </section>
-              <section id="section-food" class="section-food">
-                <h3>1 x Pizza Margherita</h3>
-                <div class="price-options-content">
-                  <div class="options-content">
-                    <button class="m-top-5">
-                      <img src="assets/icons/delete.png" alt="delete" />
-                    </button>
-                    <span class="m-bottom-2 palanquin-semibold">1</span>
-                    <button class="m-top-2">+</button>
-                  </div>
-                  <span>11,90€</span>
-                </div>
-              </section>
-            </div>
+            <div id="basket-food-content" class="basket-food-content"></div>
             <section
               id="section-payment"
               class="section-payment palanquin-semibold"
-            >
-              <table>
-                <tr>
-                  <th>Subtotal</th>
-                  <td>35,40€</td>
-                </tr>
-                <tr>
-                  <th class="p-bottom-10">Delivery fee</th>
-                  <td class="p-bottom-10">4,99€</td>
-                </tr>
-
-                <tr class="palanquin-bold row-total">
-                  <th class="p-top-5">Total</th>
-                  <td class="p-top-5">30,39€</td>
-                </tr>
-              </table>
-
-              <button class="palanquin-bold">Buy now (41,69€)</button>
-            </section>
+            ></section>
           </article>
         </div>
+        <dialog id="my-confirm-dialog1" class="palanquin-bold">
+          <button onclick="closeDialog()">X</button>
+          <img src="assets/icons/delivery-car.png" alt="delivery-car">
+          <p class="dialog-header">Order confirmed!</p>
+          <p>Your Food is on the Way!</p>
+        </dialog>
       </div>
     </main>
     <footer>

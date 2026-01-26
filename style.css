@@ -88,11 +88,14 @@ main {
 
     .food-content {
       display: flex;
-
+      margin: 20px 0;
       .article-food-content {
         display: flex;
+        flex-direction: column;
         flex: 1;
-        .article-group-food {
+
+        .article-group-food-1,
+        .article-group-food-2 {
           width: 100%;
           .article-head {
             display: flex;
@@ -103,12 +106,13 @@ main {
               display: block;
               height: 60px;
               width: 100%;
+              margin: 0 20px 0 0;
               background-color: #e76c1f;
             }
 
             h2 {
               position: absolute;
-              left: 25%;
+              left: 30%;
               top: 8%;
               font-size: 40px;
               color: #ffffff;
@@ -129,8 +133,8 @@ main {
           background-color: #fdeadc;
 
           img {
-            height: 150px;
             object-fit: cover;
+            height: 150px;
             width: 220px;
             border-radius: 10px;
           }
@@ -171,6 +175,9 @@ main {
       }
 
       .article-basket-content {
+        position: sticky;
+        top: 0;
+        left: 1440px;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -179,20 +186,19 @@ main {
         padding: 20px;
         border-top-left-radius: 30px;
         border-bottom-left-radius: 30px;
+        color: #fdeadc;
         background-color: #363534;
 
         h2 {
           margin: 20px 0;
           font-size: 32px;
           font-weight: 700;
-          color: #fdeadc;
         }
 
         .basket-food-content {
-          max-height: 420;
+          max-height: 430px;
           overflow: auto;
           overscroll-behavior: contain;
-          
 
           .section-food {
             display: flex;
@@ -214,7 +220,11 @@ main {
               .options-content {
                 display: flex;
                 align-items: center;
-                gap: 5px;
+                gap: 3px;
+
+                button {
+                  font-size: 24px;
+                }
               }
             }
           }
@@ -228,6 +238,17 @@ main {
           width: 350px;
           padding: 10px;
           color: #ffffff;
+
+          h4,
+          p {
+            font-size: 24px;
+            font-weight: 500;
+            text-align: center;
+          }
+
+          img {
+            margin-top: 70px;
+          }
 
           table {
             width: 100%;
@@ -256,7 +277,58 @@ main {
             border-radius: 60px;
             font-size: 32px;
           }
+
+          button:hover {
+            background-color: #ed9965;
+          }
+
+          button:active {
+            background-color: #cd550b;
+          }
         }
+      }
+    }
+
+    .my-confirm-dialog {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      height: 300px;
+      width: 450px;
+      padding: 32px 40px;
+      border-radius: 30px;
+      background-color: #363534;
+      color: #fdeadc;
+
+      button {
+        align-self: flex-end;
+        padding: 5px;
+      }
+
+      button:hover {
+        background-color: #555351;
+        border-radius: 5px;
+      }
+
+      button:active {
+        background-color: #282727;
+      }
+
+      img {
+        transform: rotateY(180deg);
+        width: 80px;
+      }
+
+      .dialog-header {
+        font-size: 42px;
+      }
+      p {
+        font-size: 29px;
+        margin-block-start: 0em;
+        margin-block-end: 0em;
       }
     }
   }

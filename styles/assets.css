@@ -48,6 +48,10 @@
 }
 
 
+.m-top-8 {
+  margin-top: 8px;
+}
+
 .m-top-5{
   margin-top: 5px;
 }
@@ -66,4 +70,12 @@
 
 .p-top-5{
   padding-top: 5px;
+}
+
+.d-none {
+  display: none;
+}
+
+.d-block {
+  display: block;
 }
