@@ -22,7 +22,6 @@
   font-style: normal;
 }
 
-
 .palanquin-dark-regular {
   font-family: "Palanquin Dark", sans-serif;
   font-weight: 400;
@@ -47,33 +46,52 @@
   font-style: normal;
 }
 
+.border-radius-20 {
+  border-radius: 20px;
+}
+
+.border-radius-8 {
+  border-radius: 8px;
+}
 
 .m-top-8 {
   margin-top: 8px;
 }
 
-.m-top-5{
+.m-top-5 {
   margin-top: 5px;
 }
 
 .m-top-2 {
-  margin-top:2px;
+  margin-top: 2px;
+}
+
+.m-right-20 {
+  margin-right: 20px;
 }
 
 .m-bottom-2 {
   margin-bottom: 2px;
 }
 
-.p-bottom-10{
+.p-bottom-10 {
   padding-bottom: 10px;
 }
 
-.p-top-5{
+.p-top-5 {
   padding-top: 5px;
+}
+
+.p-right-2 {
+  padding-right: 2px;
 }
 
 .d-none {
   display: none;
+}
+
+.d-flex {
+  display: flex;
 }
 
 .d-block {

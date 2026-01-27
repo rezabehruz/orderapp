@@ -1,17 +1,19 @@
-function foodTemplate(food, i) {
+function foodTemplate(food, i, price) {
     return /* html */ `
 <article id="article-food${i}" class="article-food">
     <img src="assets/img${food.img}" alt="margherita" />
     <div class="details-options-food palanquin-medium">
         <div class="title-price-food palanquin-semibold">
             <h2>${food.name}</h2>
-            <p>${food.price}€</p>
+            <p>${price}</p>
         </div>
         <p>${food.ingredients}</p>
         <div class="options-food">
-            <button class="add-to-basket border-radius-20" onclick="addToBasket(${i})">
+            <button id="btn-add-to-basket${i}" class="btn-add-to-basket border-radius-20" onclick="addToBasket(${i})">
                 Add to basket
             </button>
+            <button id="btn-added${i}" class="btn-added border-radius-20 d-none"> Added ${food.quantity} </button>
+            <button id="btn-plus${i}" class="btn-plus border-radius-8 d-none" onclick="addFood('${food.id}',${i})"> + </button>
 
         </div>
     </div>
@@ -38,14 +40,12 @@ function basketTemplate(itemsInBasket) {
     </tr>
 </table>
 
-<button id="btn-buy-now" class="palanquin-bold" onclick="confirmOrder()">Buy now (41,69€)</button>
+<button id="btn-buy-now" class="palanquin-bold" onclick="confirmOrder()">Buy now (€)</button>
 `;
     } else {
         return /*html*/ `
-<h4>Nothting here yet. </h4>
-<p>
-    Go ahead and choose something delicious!
-</p>
+<h4> Nothing here yet. </h4>
+<p> Go ahead and choose something delicious! </p>
 <img src="assets/icons/shopping_cart.svg" alt="Basket Symbol" />
 
 `;
@@ -53,26 +53,24 @@ function basketTemplate(itemsInBasket) {
 }
 
 
-function itemInBasketTemplate(food, i) {
+function itemInBasketTemplate(food, i, price) {
     return /*html*/ `
 <section id="section-food${i}" class="section-food">
-    <h3>1 x ${food.name}</h3>
+    <div class="header-content">
+        <h3>${food.quantity} x ${food.name}</h3>
+        <button id="btn-delete-2-${i}" class="d-none" onclick="deleteFood('${food.id}')"><img src="assets/icons/delete.svg" alt="delete" /></button>
+    </div>
     <div class="price-options-content">
         <div class="options-content">
-            <button class="m-top-8">
-                <img src="assets/icons/delete.svg" alt="delete" />
+            <button id="btn-subtraction${i}" class="d-none p-right-2" onclick="subFood('${food.id}')">-</button>
+            <button id="btn-delete-1-${i}" class="m-top-8" onclick="deleteFood('${food.id}')">
+                <img id="img-btn-delete-1-${i}" src="assets/icons/delete.svg" alt="delete" />
             </button>
-            <span class="m-bottom-2 palanquin-semibold">1</span>
-            <button class="m-top-2">+</button>
+            <span class="m-bottom-2 palanquin-semibold">${food.quantity}</span>
+            <button class="m-top-2" onclick="addFood('${food.id}')">+</button>
         </div>
-        <span>${food.price}€</span>
+        <span>${price}</span>
     </div>
 </section>
-`;
-}
-
-function confirmTemplate() {
-    return /*html*/ `
-
 `;
 }

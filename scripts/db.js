@@ -3,6 +3,7 @@ const foods = [
     "id": "burger_001",
     "img": "/burger/burger1.png",
     "type": "burger",
+    "quantity": 1,
     "name": "Klassischer Cheeseburger",
     "description": "Saftiges Rindfleisch-Patty mit geschmolzenem Cheddar, Salat, Tomate, Zwiebeln und Haussauce im getoasteten Brioche-Brötchen.",
     "price": 9.50,
@@ -16,6 +17,7 @@ const foods = [
     "id": "burger_002",
     "img": "/burger/burger5.png",
     "type": "burger",
+    "quantity": 1,
     "name": "Bacon-BBQ-Burger",
     "description": "Gegrilltes Rindfleisch-Patty mit knusprigem Bacon, Cheddar, Zwiebelringen und rauchiger BBQ-Sauce.",
     "price": 11.90,
@@ -29,6 +31,7 @@ const foods = [
     "id": "burger_003",
     "img": "/burger/burger4.png",
     "type": "burger",
+    "quantity": 1,
     "name": "Mushroom-Swiss-Burger",
     "description": "Rindfleisch-Patty mit sautierten Champignons, geschmolzenem Schweizer Käse und Knoblauch-Aioli.",
     "price": 11.20,
@@ -42,6 +45,7 @@ const foods = [
     "id": "burger_004",
     "img": "/burger/burger3.png",
     "type": "burger",
+    "quantity": 1,
     "name": "Scharfer Chickenburger",
     "description": "Knusprig paniertes Hähnchenfilet mit scharfer Sauce, Essiggurken und Krautsalat.",
     "price": 10.50,
@@ -55,6 +59,7 @@ const foods = [
     "id": "burger_005",
     "img": "/burger/burger2.png",
     "type": "burger",
+    "quantity": 1,
     "name": "Veggie-Burger (Plant-Based)",
     "description": "Gegrilltes pflanzliches Patty mit veganem Käse, Avocado, Salat und Tomate.",
     "price": 10.90,
@@ -68,6 +73,7 @@ const foods = [
     "id": "pizza_001",
     "img": "/pizza/margherita.jpg",
     "type": "pizza",
+    "quantity": 1,
     "name": "Pizza Margherita",
     "description": "Klassische Pizza mit Tomatensauce, frischem Mozzarella, Basilikum und Olivenöl.",
     "price": 10.50,
@@ -82,6 +88,7 @@ const foods = [
     "id": "pizza_002",
     "img": "/pizza/chorizo.jpg",
     "type": "pizza",
+    "quantity": 1,
     "name": "Pizza Salami",
     "description": "Klassische Pizza mit würziger Salami, Mozzarella und Tomatensauce.",
     "price": 12.90,
@@ -96,6 +103,7 @@ const foods = [
     "id": "pizza_003",
     "img": "/pizza/fungi.jpg",
     "type": "pizza",
+    "quantity": 1,
     "name": "BBQ-Chicken-Pizza",
     "description": "Pizza mit BBQ-Sauce, gegrilltem Hähnchen, roten Zwiebeln und Mozzarella.",
     "price": 13.90,
@@ -110,6 +118,7 @@ const foods = [
     "id": "pizza_004",
     "img": "/pizza/formagi.jpg",
     "type": "pizza",
+    "quantity": 1,
     "name": "Veggie Supreme Pizza",
     "description": "Belegt mit Paprika, Oliven, Zwiebeln, Champignons und Mozzarella.",
     "price": 12.50,
@@ -124,6 +133,7 @@ const foods = [
     "id": "pizza_005",
     "img": "/pizza/chorizo.jpg",
     "type": "pizza",
+    "quantity": 1,
     "name": "Meat Lovers Pizza",
     "description": "Deftig belegt mit Salami, Hackfleisch, Bacon und Mozzarella.",
     "price": 15.50,
@@ -137,20 +147,6 @@ const foods = [
 ];
 
 
-const basket = [
-  {
-    "id": "burger_001",
-    "img": "/burger/burger1.png",
-    "type": "burger",
-    "name": "Klassischer Cheeseburger",
-    "description": "Saftiges Rindfleisch-Patty mit geschmolzenem Cheddar, Salat, Tomate, Zwiebeln und Haussauce im getoasteten Brioche-Brötchen.",
-    "price": 9.50,
-    "calories": 720,
-    "ingredients": ["Rindfleisch-Patty, Cheddar-Käse"],
-    "is_vegetarian": false,
-    "allergens": ["Gluten", "Milch"],
-    "available": true
-  },
-];
+const basket = [];
 
 

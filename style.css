@@ -97,6 +97,7 @@ main {
         .article-group-food-1,
         .article-group-food-2 {
           width: 100%;
+          color: #363534;
           .article-head {
             display: flex;
             align-items: center;
@@ -106,7 +107,6 @@ main {
               display: block;
               height: 60px;
               width: 100%;
-              margin: 0 20px 0 0;
               background-color: #e76c1f;
             }
 
@@ -128,6 +128,8 @@ main {
         .article-food {
           display: flex;
           padding: 10px;
+          width: 780px;
+          height: 170px;
           margin: 0 15% 2% 10%;
           border-radius: 5px;
           background-color: #fdeadc;
@@ -158,16 +160,21 @@ main {
 
               button {
                 padding: 5px 8px;
-                border-radius: 8px;
                 background-color: #ffffff;
               }
 
-              button:hover {
+              .btn-add-to-basket:hover {
                 color: #e76c1f;
               }
 
-              .border-radius-20 {
-                border-radius: 20px;
+              .btn-added,
+              .btn-plus {
+                color: #e76c1f;
+              }
+
+              .btn-added:hover,
+              .btn-plus:hover {
+                color: #363534;
               }
             }
           }
@@ -178,7 +185,6 @@ main {
         position: sticky;
         top: 0;
         left: 1440px;
-        display: flex;
         flex-direction: column;
         align-items: center;
         width: 400px;
@@ -213,6 +219,21 @@ main {
             background-color: #fdeadc;
             color: #363534;
 
+            button {
+              font-size: 24px;
+            }
+
+            .header-content {
+              display: flex;
+              justify-content: space-between;
+              gap: 10px;
+
+              button {
+                align-self: self-start;
+                padding-top: 5px;
+              }
+            }
+
             .price-options-content {
               display: flex;
               justify-content: space-between;
@@ -221,10 +242,6 @@ main {
                 display: flex;
                 align-items: center;
                 gap: 3px;
-
-                button {
-                  font-size: 24px;
-                }
               }
             }
           }
