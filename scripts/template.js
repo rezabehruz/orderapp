@@ -3,17 +3,21 @@ function foodTemplate(food, i, price) {
 <article id="article-food${i}" class="article-food">
     <img src="assets/img${food.img}" alt="margherita" />
     <div class="details-options-food palanquin-medium">
-        <div class="title-price-food palanquin-semibold">
-            <h2>${food.name}</h2>
-            <p>${price}</p>
+        <div class="title-ingredients-food">
+            <h2 class="palanquin-semibold">${food.name}</h2>
+            <p>${food.ingredients}</p>
         </div>
-        <p>${food.ingredients}</p>
-        <div class="options-food">
+        <div class="price-options-food">
+            <span class="palanquin-semibold">${price}</span>
+
+            <div id="added-plus-food${i}" class="added-plus-food d-none">
+                <button id="btn-added${i}" class="btn-added border-radius-20"> Added ${food.quantity} </button>
+                <button id="btn-plus${i}" class="btn-plus border-radius-8" onclick="addFood('${food.id}',${i})"> + </button>
+            </div>
+
             <button id="btn-add-to-basket${i}" class="btn-add-to-basket border-radius-20" onclick="addToBasket(${i})">
                 Add to basket
             </button>
-            <button id="btn-added${i}" class="btn-added border-radius-20 d-none"> Added ${food.quantity} </button>
-            <button id="btn-plus${i}" class="btn-plus border-radius-8 d-none" onclick="addFood('${food.id}',${i})"> + </button>
 
         </div>
     </div>
@@ -52,7 +56,6 @@ function basketTemplate(itemsInBasket) {
     }
 }
 
-
 function itemInBasketTemplate(food, i, price) {
     return /*html*/ `
 <section id="section-food${i}" class="section-food">
@@ -63,7 +66,7 @@ function itemInBasketTemplate(food, i, price) {
     <div class="price-options-content">
         <div class="options-content">
             <button id="btn-subtraction${i}" class="d-none p-right-2" onclick="subFood('${food.id}')">-</button>
-            <button id="btn-delete-1-${i}" class="m-top-8" onclick="deleteFood('${food.id}')">
+            <button id="btn-delete-1-${i}" class="m-top-4" onclick="deleteFood('${food.id}')">
                 <img id="img-btn-delete-1-${i}" src="assets/icons/delete.svg" alt="delete" />
             </button>
             <span class="m-bottom-2 palanquin-semibold">${food.quantity}</span>

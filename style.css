@@ -81,7 +81,9 @@ main {
         }
       }
       p {
+        text-align: center;
         margin-top: 20px;
+        padding: 0 10px;
         font-size: 24px;
       }
     }
@@ -110,53 +112,75 @@ main {
               background-color: #e76c1f;
             }
 
-            h2 {
+            .logo-name-content {
+              display: flex;
+              align-items: center;
+              gap: 15px;
               position: absolute;
-              left: 30%;
-              top: 8%;
+              top: 0;
+              padding-left: 10%;
+              height: 100px;
+              width: 100%;
               font-size: 40px;
               color: #ffffff;
-            }
 
-            img {
-              position: absolute;
-              left: 18%;
+              img {
+                width: 85px;
+                object-fit: contain;
+              }
+
+              h2 {
+                margin-bottom: 5px;
+              }
             }
           }
         }
 
         .article-food {
           display: flex;
-          padding: 10px;
-          width: 780px;
+          flex: 1;
+          padding: 0 10px;
+          max-width: 780px;
           height: 170px;
           margin: 0 15% 2% 10%;
           border-radius: 5px;
           background-color: #fdeadc;
+          font-size: 16px;
 
           img {
             object-fit: cover;
             height: 150px;
             width: 220px;
+            margin: 10px 0;
             border-radius: 10px;
           }
 
           .details-options-food {
             display: flex;
-            flex-direction: column;
             flex: 1;
-            padding: 10px;
-            font-size: 16px;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 0 10px;
+            margin-bottom: 10px;
 
-            .title-price-food {
+            .title-ingredients-food {
               display: flex;
-              justify-content: space-between;
-              font-size: 24px;
+
+              flex-direction: column;
+
+              h2 {
+                font-size: 24px;
+              }
             }
 
-            .options-food {
-              align-self: flex-end;
-              margin-top: 20px;
+            .price-options-food {
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+              align-items: flex-end;
+              span {
+                font-size: 24px;
+              }
 
               button {
                 padding: 5px 8px;
@@ -202,8 +226,12 @@ main {
         }
 
         .basket-food-content {
-          max-height: 430px;
-          overflow: auto;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          max-height: 400px;
+          width: 350px;
+          overflow-y: auto;
           overscroll-behavior: contain;
 
           .section-food {
@@ -211,10 +239,9 @@ main {
             flex-direction: column;
             font-size: 22px;
             font-weight: 700;
-            width: 350px;
-
+            width: 330px;
             border-radius: 20px;
-            padding: 20px;
+            padding: 15px;
             margin-bottom: 10px;
             background-color: #fdeadc;
             color: #363534;
@@ -315,7 +342,7 @@ main {
       transform: translate(-50%, -50%);
       height: 300px;
       width: 450px;
-      padding: 32px 40px;
+      padding: 20px 30px;
       border-radius: 30px;
       background-color: #363534;
       color: #fdeadc;
@@ -346,6 +373,51 @@ main {
         font-size: 29px;
         margin-block-start: 0em;
         margin-block-end: 0em;
+      }
+    }
+
+    .menu-bar {
+      display: none;
+      align-items: center;
+      position: fixed;
+      bottom: 0;
+      z-index: 1;
+      height: 60px;
+      width: 100vw;
+      background-color: #363534;
+
+      ul {
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+        padding: 5px;
+
+        li {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 10px;
+          height: 50px;
+        }
+
+        .shopping-cart {
+
+          .item-in-basket {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            height: 15px;
+            width: 15px;
+            font-size: 13px;
+            padding-bottom: 4px;
+            border-radius: 20px;
+            background-color: #e76c1f;
+            color: #fdeadc;
+          }
+        }
       }
     }
   }
@@ -382,6 +454,220 @@ footer {
     a:hover {
       background-color: #f57a2e;
       border-radius: 5px;
+    }
+  }
+}
+
+@media (max-width: 1150px) {
+  main {
+    .content {
+      .food-content {
+        .article-food-content {
+          .article-group-food-1,
+          .article-group-food-2 {
+            .article-head {
+              height: 80px;
+
+              span {
+                display: block;
+                height: 40px;
+                width: 100%;
+                background-color: #e76c1f;
+              }
+
+              .logo-name-content {
+
+                height: 80px;
+                width: 100%;
+                font-size: 30px;
+                color: #ffffff;
+
+                
+                img {
+                  width: 65px;
+                  object-fit: contain;
+                }
+
+                h2 {
+                  margin-bottom: 5px;
+                }
+
+              }
+            }
+          }
+
+          .article-food {
+            .details-options-food {
+              .title-ingredients-food {
+                h2 {
+                  font-size: 20px;
+                }
+              }
+              .price-options-food {
+                span {
+                  font-size: 20px;
+                }
+              }
+            }
+          }
+        }
+        .article-basket-content {
+          width: 350px;
+
+          .basket-food-content {
+            width: 320px;
+
+            .section-food {
+              width: 300px;
+              font-size: 18px;
+            }
+          }
+          .section-payment {
+            width: 300px;
+            font-size: 16px;
+
+            button {
+              font-size: 24px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 985px) {
+  main {
+    .content {
+      .food-content {
+        .article-food-content {
+          .article-group-food-1,
+          .article-group-food-2 {
+            .article-head {
+            }
+          }
+          .article-food {
+            flex-direction: column;
+            height: 300px;
+            padding: 10px;
+
+            img {
+              margin: 0;
+              width: 100%;
+            }
+
+            .details-options-food {
+              flex-direction: column;
+              flex: 1;
+              .title-ingredients-food {
+                h2 {
+                  font-size: 18px;
+                }
+              }
+              .price-options-food {
+                flex-direction: row;
+
+                span {
+                  font-size: 18px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  main {
+    .content {
+      .content-head {
+        .content-header-evaluation {
+          gap: 5px;
+          h1 {
+            font-size: 25px;
+          }
+          img {
+            width: 40px;
+          }
+        }
+
+        p {
+          font-size: 16px;
+        }
+      }
+      .food-content {
+        .article-food-content {
+          .article-group-food-1,
+          .article-group-food-2 {
+            .article-head {
+              align-items: flex-end;
+              height: 90px;
+
+              span {
+                height: 60px;
+                margin-right: 0;
+              }
+              .logo-name-content {
+                flex-direction: column;
+                gap: 0;
+
+                img {
+                  width: 40px;
+                }
+
+                h2 {
+                  font-size: 25px;
+                }
+              }
+            }
+          }
+
+          .article-food {
+            margin: 4%;
+            padding: 0;
+            .details-options-food {
+              .title-ingredients-food {
+              }
+              .price-options-food {
+                span {
+                }
+              }
+            }
+          }
+        }
+        .article-basket-content {
+          position: fixed;
+          top: 200px;
+          left: 25%;
+         
+
+          .basket-food-content {
+          }
+          .section-payment {
+          }
+        }
+      }
+
+      .menu-bar {
+        display: flex;
+      }
+    }
+  }
+
+  footer {
+    .content {
+      margin-bottom: 100px;
+
+      ul {
+        flex-direction: column;
+
+        a {
+          padding: 0;
+          gap: 0;
+        }
+      }
     }
   }
 }

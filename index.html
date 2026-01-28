@@ -66,8 +66,10 @@
             >
               <div class="article-head">
                 <span class="m-right-20"></span>
-                <h2 class="palanquin-semibold">Pizza (30cm)</h2>
-                <img src="assets/img/pizza/pizza-logo.png" alt="pizza-logo" />
+                <div class="logo-name-content">
+                  <img src="assets/img/pizza/pizza-logo.png" alt="pizza-logo" />
+                  <h2 class="palanquin-semibold">Pizza (30cm)</h2>
+                </div>
               </div>
             </article>
             <article
@@ -76,14 +78,16 @@
             >
               <div class="article-head">
                 <span class="m-right-20"></span>
-                <h2 class="palanquin-semibold">Burger</h2>
-                <img src="assets/img/burger/burger.png" alt="pizza-logo" />
+                <div class="logo-name-content">
+                  <img src="assets/img/burger/burger.png" alt="Burger-logo" />
+                  <h2 class="palanquin-semibold">Burger</h2>
+                </div>
               </div>
             </article>
           </article>
           <article
             id="article-basket-content"
-            class="article-basket-content palanquin-medium d-none"
+            class="article-basket-content palanquin-medium d-flex"
           >
             <h2>Your Basket</h2>
             <div id="basket-food-content" class="basket-food-content"></div>
@@ -95,10 +99,36 @@
         </div>
         <dialog id="my-confirm-dialog1" class="palanquin-bold">
           <button onclick="closeDialog()">X</button>
-          <img src="assets/icons/delivery-car.png" alt="delivery-car">
+          <img src="assets/icons/delivery-car.png" alt="delivery-car" />
           <p class="dialog-header">Order confirmed!</p>
           <p>Your Food is on the Way!</p>
         </dialog>
+
+        <div class="menu-bar">
+          <ul>
+            <li>
+              <a href="#"><img src="assets/icons/home.png" alt="home" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="assets/icons/person.png" alt="person" /></a>
+            </li>
+            <li>
+              <a href="#"
+                ><img
+                  src="assets/icons/takeout_dining_2.png"
+                  alt="takeout_dining"
+              /></a>
+
+              
+            </li>
+            <li id="shopping-cart-1" class="shopping-cart">
+              <a href="#"
+                ><img src="assets/icons/shopping_cart.png" alt="shopping_cart"
+              /></a>
+              <span id="item-in-basket-1" class="item-in-basket palanquin-regular">3</span>
+            </li>
+          </ul>
+        </div>
       </div>
     </main>
     <footer>

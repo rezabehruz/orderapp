@@ -55,8 +55,9 @@ function renderItemsInBasket() {
       document.getElementById("btn-subtraction" + i).classList.remove("d-none");
     }
 
-     document.getElementById("img-btn-delete-1-" + i).addEventListener("mouseover",deleteHover);
-    // document.getElementById("img-btn-delete-1-" + i).addEventListener("mouseout", (event)=> console.log("from mouseout listener!"));
+    
+     document.getElementById("btn-delete-1-"+i).addEventListener("mouseover",function(){ deleteHover(i) }, false);
+    
   }
 
   subtotalPriceRef.innerText = formatPrice(subtotalPrice);
@@ -64,16 +65,15 @@ function renderItemsInBasket() {
   btnTotalPriceRef.innerHTML = "Buy now (" + formatPrice(subtotalPrice + 4.99) +")";
 }
 
-function deleteHover(event){
-  event.target.src = "/assets/icons/delete-hover.svg";
+function deleteHover(k){
+  document.getElementById("img-btn-delete-1-"+k).src = "assets/icons/delete-hover.svg";
 }
 
-function addToBasket(i) {
-  const basketContentRef = document.getElementById("article-basket-content");
-  const btnAddToBasketRef = document.getElementById(`btn-add-to-basket${i}`);
-  const btnAddedRef = document.getElementById(`btn-added${i}`);
-  const btnPlusRef = document.getElementById(`btn-plus${i}`);
+const basketContentRef = document.getElementById("article-basket-content");
 
+
+function addToBasket(i) {
+  const btnAddToBasketRef = document.getElementById(`btn-add-to-basket${i}`);
 
   if (basket.length > 0) {
     basket.unshift(foods[i]);
@@ -85,9 +85,8 @@ function addToBasket(i) {
 
   basketContentRef.classList.add("d-flex");
   btnAddToBasketRef.classList.add("d-none");
-  btnAddedRef.classList.remove("d-none");
+  document.getElementById("added-plus-food"+i).classList.remove("d-none");
   document.getElementById("btn-added"+ i).innerText = "Added " + foods[i].quantity;
-  btnPlusRef.classList.remove("d-none");
 }
 
 function confirmOrder() {
@@ -96,6 +95,9 @@ function confirmOrder() {
   myDialog.classList.add("my-confirm-dialog");
 
   setTimeout(closeDialog, 3000);
+
+  basketContentRef.classList.remove("d-flex");
+  basketContentRef.classList.add("d-none");
 
   for(let i = 0; i < basket.length; i++){
     const indexInFoods = foods.findIndex(element => element.id == basket[i].id);
@@ -123,8 +125,9 @@ function deleteFood(id) {
   
   basket.splice(indexInBasket, 1);
   foods[indexInFoods].quantity = 1;
-  document.getElementById("btn-added"+ indexInFoods).classList.add("d-none");
-  document.getElementById("btn-plus"+ indexInFoods).classList.add("d-none");
+  // document.getElementById("btn-added"+ indexInFoods).classList.add("d-none");
+  // document.getElementById("btn-plus"+ indexInFoods).classList.add("d-none");
+  document.getElementById("added-plus-food"+ indexInFoods).classList.add("d-none");
   document.getElementById("btn-add-to-basket"+ indexInFoods).classList.remove("d-none");
   
   if (basket.length == 0){ 
