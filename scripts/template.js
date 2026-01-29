@@ -61,12 +61,12 @@ function itemInBasketTemplate(food, i, price) {
 <section id="section-food${i}" class="section-food">
     <div class="header-content">
         <h3>${food.quantity} x ${food.name}</h3>
-        <button id="btn-delete-2-${i}" class="d-none" onclick="deleteFood('${food.id}')"><img src="assets/icons/delete.svg" alt="delete" /></button>
+        <button id="btn-delete-2-${i}" class="btn-delete-2 d-none" onclick="deleteFood('${food.id}')"><img src="assets/icons/delete.svg" alt="delete" /></button>
     </div>
     <div class="price-options-content">
         <div class="options-content">
             <button id="btn-subtraction${i}" class="d-none p-right-2" onclick="subFood('${food.id}')">-</button>
-            <button id="btn-delete-1-${i}" class="m-top-4" onclick="deleteFood('${food.id}')">
+            <button id="btn-delete-1-${i}" class="btn-delete-1 m-top-4" onclick="deleteFood('${food.id}')">
                 <img id="img-btn-delete-1-${i}" src="assets/icons/delete.svg" alt="delete" />
             </button>
             <span class="m-bottom-2 palanquin-semibold">${food.quantity}</span>

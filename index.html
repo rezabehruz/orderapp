@@ -107,25 +107,35 @@
         <div class="menu-bar">
           <ul>
             <li>
-              <a href="#"><img src="assets/icons/home.png" alt="home" /></a>
+              <button><img src="assets/icons/home.png" alt="home" /></button>
             </li>
             <li>
-              <a href="#"><img src="assets/icons/person.png" alt="person" /></a>
+              <button>
+                <img src="assets/icons/person.png" alt="person" />
+              </button>
             </li>
             <li>
-              <a href="#"
-                ><img
+              <button>
+                <img
                   src="assets/icons/takeout_dining_2.png"
                   alt="takeout_dining"
-              /></a>
-
-              
+                />
+              </button>
             </li>
-            <li id="shopping-cart-1" class="shopping-cart">
-              <a href="#"
-                ><img src="assets/icons/shopping_cart.png" alt="shopping_cart"
-              /></a>
-              <span id="item-in-basket-1" class="item-in-basket palanquin-regular">3</span>
+            <li
+              id="shopping-cart-1"
+              class="shopping-cart"
+              onclick="showBasket()"
+            >
+              <button>
+                <img src="assets/icons/shopping_cart.png" alt="shopping_cart" />
+              </button>
+              <div id="counter-container1" class="">
+                <span
+                  id="item-in-basket-1"
+                  class="item-in-basket palanquin-regular"
+                ></span>
+              </div>
             </li>
           </ul>
         </div>

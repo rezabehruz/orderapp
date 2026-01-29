@@ -208,7 +208,6 @@ main {
       .article-basket-content {
         position: sticky;
         top: 0;
-        left: 1440px;
         flex-direction: column;
         align-items: center;
         width: 400px;
@@ -402,20 +401,24 @@ main {
 
         .shopping-cart {
 
-          .item-in-basket {
+          .counter-container{
             display: flex;
-            align-items: center;
             justify-content: center;
+            align-items: center;
             position: absolute;
-            top: 5px;
-            right: 5px;
-            height: 15px;
-            width: 15px;
-            font-size: 13px;
-            padding-bottom: 4px;
-            border-radius: 20px;
+            top: -5px;
+            right: -5px;
+            height: 23px;
+            width: 23px;
+            font-size: 16px;
+            border-radius: 50%;
             background-color: #e76c1f;
             color: #fdeadc;
+
+            .item-in-basket {
+              top: -2px;
+              background-color: transparent;
+                      }
           }
         }
       }
@@ -541,11 +544,6 @@ footer {
     .content {
       .food-content {
         .article-food-content {
-          .article-group-food-1,
-          .article-group-food-2 {
-            .article-head {
-            }
-          }
           .article-food {
             flex-direction: column;
             height: 300px;
@@ -627,26 +625,35 @@ footer {
           .article-food {
             margin: 4%;
             padding: 0;
-            .details-options-food {
-              .title-ingredients-food {
-              }
-              .price-options-food {
-                span {
-                }
-              }
-            }
           }
         }
         .article-basket-content {
-          position: fixed;
-          top: 200px;
+          display: none;
           left: 25%;
-         
+          width: 310px;
+          border-radius: 30px;
+          padding: 0;
 
           .basket-food-content {
+            width: 300px;
+
+            .section-food {
+              width: 290px;
+            }
           }
-          .section-payment {
-          }
+        }
+      }
+
+      .my-confirm-dialog {
+        width: 300px;
+
+        .dialog-header {
+          font-size: 20px;
+        }
+
+        p {
+          font-size: 16px;
+          text-align: center;
         }
       }
 
