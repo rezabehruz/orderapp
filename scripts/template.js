@@ -25,9 +25,8 @@ function foodTemplate(food, i, price) {
 `;
 }
 
-function basketTemplate(itemsInBasket) {
-    if (itemsInBasket) {
-        return /*html*/ `
+function basketTemplate() {
+    return /*html*/ `
 <table>
     <tr>
         <th>Subtotal</th>
@@ -46,21 +45,21 @@ function basketTemplate(itemsInBasket) {
 
 <button id="btn-buy-now" class="palanquin-bold" onclick="confirmOrder()">Buy now (€)</button>
 `;
-    } else {
-        return /*html*/ `
+}
+
+function basketTemplateEmpty() {
+    return /*html*/ `
 <h4> Nothing here yet. </h4>
 <p> Go ahead and choose something delicious! </p>
 <img src="assets/icons/shopping_cart.svg" alt="Basket Symbol" />
-
 `;
-    }
 }
 
 function itemInBasketTemplate(food, i, price) {
     return /*html*/ `
 <section id="section-food${i}" class="section-food">
     <div class="header-content">
-        <h3>${food.quantity} x ${food.name}</h3>
+        <h3>1 x ${food.name}</h3>
         <button id="btn-delete-2-${i}" class="btn-delete-2 d-none" onclick="deleteFood('${food.id}')"><img src="assets/icons/delete.svg" alt="delete" /></button>
     </div>
     <div class="price-options-content">

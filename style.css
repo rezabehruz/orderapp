@@ -222,6 +222,7 @@ main {
           margin: 20px 0;
           font-size: 32px;
           font-weight: 700;
+          text-align: center;
         }
 
         .basket-food-content {
@@ -318,7 +319,7 @@ main {
             margin-top: 20px;
             padding: 0 35px;
             border-radius: 60px;
-            font-size: 32px;
+            font-size: 24px;
           }
 
           button:hover {
