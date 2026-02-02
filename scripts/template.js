@@ -9,16 +9,13 @@ function foodTemplate(food, i, price) {
         </div>
         <div class="price-options-food">
             <span class="palanquin-semibold">${price}</span>
-
             <div id="added-plus-food${i}" class="added-plus-food d-none">
                 <button id="btn-added${i}" class="btn-added border-radius-20"> Added ${food.quantity} </button>
                 <button id="btn-plus${i}" class="btn-plus border-radius-8" onclick="addFood('${food.id}',${i})"> + </button>
             </div>
-
             <button id="btn-add-to-basket${i}" class="btn-add-to-basket border-radius-20" onclick="addToBasket(${i})">
                 Add to basket
             </button>
-
         </div>
     </div>
 </article>
@@ -59,7 +56,7 @@ function itemInBasketTemplate(food, i, price) {
     return /*html*/ `
 <section id="section-food${i}" class="section-food">
     <div class="header-content">
-        <h3>1 x ${food.name}</h3>
+        <h3>${food.name}</h3>
         <button id="btn-delete-2-${i}" class="btn-delete-2 d-none" onclick="deleteFood('${food.id}')"><img src="assets/icons/delete.svg" alt="delete" /></button>
     </div>
     <div class="price-options-content">

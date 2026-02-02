@@ -8,7 +8,6 @@ const contentItemInBasketRef = document.getElementById("basket-food-content");
 const myDialog = document.getElementById("my-confirm-dialog1");
 
 let subtotalPriceRef, totalPriceRef, btnTotalPriceRef;
-
 let articleGroupFoodOneRefDisplay = false;
 let articleGroupFoodTwoRefDisplay = false;
 let mobileBasket = false;
@@ -105,8 +104,7 @@ function confirmOrder() {
   }
   basket.splice(this.length);
 
-  showMobileBasket();
-  
+  if(mobileBasket) showMobileBasket();
   document.getElementById("counter-container1").classList.remove("counter-container");
   document.getElementById("item-in-basket-1").innerText = "";
 
